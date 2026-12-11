@@ -1,29 +1,38 @@
 <div align="center">
-  <a href="https://baibhavconnect.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Baibhav+Kumar+%F0%9F%91%8B;Full-Stack+Developer+%7C+Next.js+%26+TypeScript;Cybersecurity+%26+Python+Enthusiast" alt="Typing SVG" />
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a5f,100:58a6ff&height=180&section=header&text=Baibhav%20Kumar&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Cybersecurity%20%26%20AI-ML&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Header Banner" />
 
-  <p>Building scalable full-stack web apps, security tools, and computer vision projects.</p>
+  <a href="https://baibhavconnect.vercel.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&lines=Building+scalable+Next.js+%26+TypeScript+apps;Exploring+Cybersecurity+%26+Computer+Vision;Solving+problems+with+C%2B%2B%2C+Java+%26+Python" alt="Typing SVG" />
+  </a>
 
   <p>
     <a href="https://baibhavconnect.vercel.app/">
       <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
     </a>
+    <a href="https://ubantuportfolio.vercel.app/">
+      <img src="https://img.shields.io/badge/Ubuntu_Portfolio-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu Portfolio" />
+    </a>
     <a href="https://www.linkedin.com/in/baibhavkumar-connect">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
-    <img src="https://komarev.com/ghpvc/?username=venomzza&color=58a6ff&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=venomzza&color=58a6ff&style=for-the-badge&label=VIEWS" alt="Profile Views" />
   </p>
 </div>
 
 ---
 
-### About Me
+### `whoami`
 
-- **Full-Stack Development:** Building modern web applications using **Next.js, React, TypeScript, Node.js, Prisma, MongoDB & MySQL**.
-- **Security & Computer Vision:** Exploring **Python** for web vulnerability scanning (`w3bxAN`) and **OpenCV** for face recognition systems.
-- **Problem Solving:** Practicing Data Structures & Algorithms in **C++** and **Java**.
-- **Portfolio:** Check out my work at [baibhavconnect.vercel.app](https://baibhavconnect.vercel.app/) and [ubantuportfolio.vercel.app](https://ubantuportfolio.vercel.app/).
+```ts
+const baibhav = {
+  role: "Full-Stack Developer & Security Enthusiast",
+  stack: ["Next.js", "TypeScript", "Node.js", "Python", "Prisma", "MongoDB"],
+  interests: ["Web Development", "Cybersecurity", "Computer Vision (OpenCV)", "DSA"],
+  languages: ["C", "C++", "Java", "Python", "JavaScript", "TypeScript", "PHP"],
+  portfolio: "https://baibhavconnect.vercel.app/",
+  funFact: "I built an interactive Ubuntu-themed web desktop as a portfolio!"
+};
+```
 
 ---
 
@@ -32,18 +41,6 @@
 <div align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,ts,php,nextjs,react,tailwind,html,css,nodejs,express,prisma,mongodb,mysql,git,github,vercel,linux,vscode&perline=11&theme=dark" alt="Tech Stack" />
 </div>
-
----
-
-### Featured Projects
-
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| [**Playstream-Engine**](https://github.com/venomzza/Playstream-Engine) | Media streaming engine & web platform deployed on Vercel | `JavaScript` `Vercel` |
-| [**Face-Recognition-Attendance**](https://github.com/venomzza/Face-Recognition-Attendence-system) | Automated attendance management system using real-time face recognition | `Python` `OpenCV` |
-| [**Web Vulnerability Scanner (`w3bxAN`)**](https://github.com/venomzza/web-based-vulnerbility-Scanner-) | Automated scanner for detecting SQLi, XSS, File Inclusion & RCE | `Python` `Security` |
-| [**Ubantu Web Desktop**](https://github.com/venomzza/Ubantu) | Interactive Ubuntu-inspired desktop portfolio experience on the web | `Next.js` `Tailwind CSS` |
-| [**Chat Application**](https://github.com/venomzza/Chat-application) | Real-time messaging web app with custom backend models | `Node.js` `JavaScript` |
 
 ---
 
@@ -60,6 +57,8 @@
       </td>
     </tr>
   </table>
+  <br />
+  <img src="https://streak-stats.demolab.com?user=venomzza&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
 </div>
 
 ---
@@ -69,3 +68,5 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/venomzza/venomzza/output/snake.svg" alt="Snake animation" />
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1e3a5f,100:0d1117&height=100&section=footer" width="100%" alt="Footer Banner" />
