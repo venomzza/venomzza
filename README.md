@@ -6,16 +6,10 @@
   </a>
 
   <p>
-    <a href="https://baibhavconnect.vercel.app/">
-      <img src="https://img.shields.io/badge/Portfolio-238636?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-    </a>
-    <a href="https://ubantuportfolio.vercel.app/">
-      <img src="https://img.shields.io/badge/Ubuntu_Portfolio-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu Portfolio" />
-    </a>
-    <a href="https://www.linkedin.com/in/baibhavkumar-connect">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <img src="https://komarev.com/ghpvc/?username=venomzza&color=58a6ff&style=for-the-badge&label=VIEWS" alt="Profile Views" />
+    <a href="https://baibhavconnect.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-58a6ff?style=flat&logo=vercel&logoColor=white&labelColor=161b22" alt="Portfolio" /></a>&nbsp;
+    <a href="https://ubantuportfolio.vercel.app/"><img src="https://img.shields.io/badge/Ubuntu_OS-Launch-E95420?style=flat&logo=ubuntu&logoColor=white&labelColor=161b22" alt="Ubuntu Portfolio" /></a>&nbsp;
+    <a href="https://www.linkedin.com/in/baibhavkumar-connect"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white&labelColor=161b22" alt="LinkedIn" /></a>&nbsp;
+    <img src="https://komarev.com/ghpvc/?username=venomzza&color=8957e5&style=flat&label=Views" alt="Profile Views" />
   </p>
 </div>
 
