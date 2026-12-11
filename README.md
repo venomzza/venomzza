@@ -1,13 +1,13 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a5f,100:58a6ff&height=150&section=header&text=Baibhav%20Kumar&fontSize=42&fontColor=ffffff&fontAlignY=45" width="100%" alt="Header Banner" />
+  <h1>Hey, I'm Baibhav Kumar 👋</h1>
 
   <a href="https://baibhavconnect.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&lines=Building+scalable+Next.js+%26+TypeScript+apps;Exploring+Cybersecurity+%26+Computer+Vision;Solving+problems+with+C%2B%2B%2C+Java+%26+Python" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Full-Stack+Developer+%E2%80%A2+Next.js+%26+TS;Cybersecurity+%26+Computer+Vision;Problem+Solver+%E2%80%A2+C%2B%2B%2C+Java+%26+Python" alt="Typing SVG" />
   </a>
 
   <p>
     <a href="https://baibhavconnect.vercel.app/">
-      <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+      <img src="https://img.shields.io/badge/Portfolio-238636?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
     </a>
     <a href="https://ubantuportfolio.vercel.app/">
       <img src="https://img.shields.io/badge/Ubuntu_Portfolio-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu Portfolio" />
@@ -21,7 +21,7 @@
 
 ---
 
-### `whoami`
+### About Me
 
 ```ts
 const baibhav = {
@@ -29,8 +29,7 @@ const baibhav = {
   stack: ["Next.js", "TypeScript", "Node.js", "Python", "Prisma", "MongoDB"],
   interests: ["Web Development", "Cybersecurity", "Computer Vision (OpenCV)", "DSA"],
   languages: ["C", "C++", "Java", "Python", "JavaScript", "TypeScript", "PHP"],
-  portfolio: "https://baibhavconnect.vercel.app/",
-  funFact: "I built an interactive Ubuntu-themed web desktop as a portfolio!"
+  portfolio: "https://baibhavconnect.vercel.app/"
 };
 ```
 
@@ -68,5 +67,3 @@ const baibhav = {
 <div align="center">
   <img src="https://raw.githubusercontent.com/venomzza/venomzza/output/snake.svg" alt="Snake animation" />
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1e3a5f,100:0d1117&height=100&section=footer" width="100%" alt="Footer Banner" />
