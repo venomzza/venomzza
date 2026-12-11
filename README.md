@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a5f,100:58a6ff&height=180&section=header&text=Baibhav%20Kumar&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Cybersecurity%20%26%20AI-ML&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a5f,100:58a6ff&height=150&section=header&text=Baibhav%20Kumar&fontSize=42&fontColor=ffffff&fontAlignY=45" width="100%" alt="Header Banner" />
 
   <a href="https://baibhavconnect.vercel.app/">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&lines=Building+scalable+Next.js+%26+TypeScript+apps;Exploring+Cybersecurity+%26+Computer+Vision;Solving+problems+with+C%2B%2B%2C+Java+%26+Python" alt="Typing SVG" />
@@ -58,7 +58,7 @@ const baibhav = {
     </tr>
   </table>
   <br />
-  <img src="https://streak-stats.demolab.com?user=venomzza&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=venomzza&theme=tokyonight&hide_border=true&background=0d1117&disable_animations=true" alt="GitHub Streak" />
 </div>
 
 ---
