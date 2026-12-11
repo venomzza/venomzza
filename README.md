@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hey, I'm Baibhav Kumar 👋</h1>
+  <img src="https://raw.githubusercontent.com/venomzza/venomzza/main/banner.svg" width="100%" alt="Baibhav Kumar Banner" />
 
   <a href="https://baibhavconnect.vercel.app/">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Full-Stack+Developer+%E2%80%A2+Next.js+%26+Node.js;Cybersecurity+%26+Backend+Engineering;Problem+Solver+%E2%80%A2+Java+%26+JavaScript" alt="Typing SVG" />
