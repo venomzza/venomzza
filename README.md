@@ -1,8 +1,8 @@
 <div align="center">
   <!-- GitHub Stats -->
-<img src="https://github-readme-stats1-khaki-two.vercel.app/api?username=venomzza&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" />
+<img src="https://github-readme-stats-olive-beta-82.vercel.app/api?username=venomzza&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" />
 
-  <img src="https://github-readme-stats1-khaki-two.vercel.app/api/top-langs/?username=venomzza&layout=compact&theme=dracula" />
+  <img src="https://github-readme-stats-olive-beta-82.vercel.app/api/top-langs/?username=venomzza&layout=compact&theme=dracula" />
 </div>
 
 ###
