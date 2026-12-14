@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 240" width="850" height="240">
+  <defs>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0d1424"/>
+    </linearGradient>
+    <radialGradient id="cardGlow1" cx="80%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cardGlow2" cx="80%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="850" height="240" rx="16" fill="url(#panelBg)"/>
+  <rect x="0.75" y="0.75" width="848.5" height="238.5" rx="15.5" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+  <text x="28" y="36" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">Brightest Stars</text>
+  <text x="28" y="54" fill="#64748b" font-family="ui-monospace, monospace" font-size="11.5">Featured repositories &amp; live web builds</text>
+
+  <!-- Card 1: Playstream-Engine -->
+  <g transform="translate(28, 72)">
+    <rect width="252" height="140" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.2"/>
+    <rect width="252" height="140" rx="12" fill="url(#cardGlow1)"/>
+    <text x="16" y="28" fill="#7dd3fc" font-family="-apple-system, sans-serif" font-size="14" font-weight="700">Playstream-Engine</text>
+    <text x="16" y="50" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="11.5">Media streaming engine &amp;</text>
+    <text x="16" y="66" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="11.5">web platform on Vercel</text>
+    <circle cx="22" cy="112" r="4" fill="#facc15"/>
+    <text x="32" y="116" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11">JavaScript</text>
+    <!-- Progress Ring -->
+    <g transform="translate(208, 96)">
+      <circle cx="0" cy="0" r="20" fill="none" stroke="#1e293b" stroke-width="4"/>
+      <circle cx="0" cy="0" r="20" fill="none" stroke="#facc15" stroke-width="4" stroke-dasharray="110 126" stroke-linecap="round" transform="rotate(-90)"/>
+      <text x="0" y="4" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="10" font-weight="700">JS</text>
+    </g>
+  </g>
+
+  <!-- Card 2: Ubantu -->
+  <g transform="translate(299, 72)">
+    <rect width="252" height="140" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.2"/>
+    <rect width="252" height="140" rx="12" fill="url(#cardGlow2)"/>
+    <text x="16" y="28" fill="#c4b5fd" font-family="-apple-system, sans-serif" font-size="14" font-weight="700">Ubantu Portfolio</text>
+    <text x="16" y="50" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="11.5">Interactive Ubuntu-themed</text>
+    <text x="16" y="66" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="11.5">web desktop experience</text>
+    <circle cx="22" cy="112" r="4" fill="#38bdf8"/>
+    <text x="32" y="116" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11">Next.js</text>
+    <!-- Progress Ring -->
+    <g transform="translate(208, 96)">
+      <circle cx="0" cy="0" r="20" fill="none" stroke="#1e293b" stroke-width="4"/>
+      <circle cx="0" cy="0" r="20" fill="none" stroke="#38bdf8" stroke-width="4" stroke-dasharray="104 126" stroke-linecap="round" transform="rotate(-90)"/>
+      <text x="0" y="4" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="10" font-weight="700">UI</text>
+    </g>
+  </g>
+
+  <!-- Card 3: Chat-application -->
+  <g transform="translate(570, 72)">
+    <rect width="252" height="140" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.2"/>
+    <rect width="252" height="140" rx="12" fill="url(#cardGlow1)"/>
+    <text x="16" y="28" fill="#7dd3fc" font-family="-apple-system, sans-serif" font-size="14" font-weight="700">Chat-application</text>
+    <text x="16" y="50" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="11.5">Real-time messaging app</text>
+    <text x="16" y="66" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="11.5">with Node.js &amp; MongoDB</text>
+    <circle cx="22" cy="112" r="4" fill="#34d399"/>
+    <text x="32" y="116" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11">Node.js</text>
+    <!-- Progress Ring -->
+    <g transform="translate(208, 96)">
+      <circle cx="0" cy="0" r="20" fill="none" stroke="#1e293b" stroke-width="4"/>
+      <circle cx="0" cy="0" r="20" fill="none" stroke="#34d399" stroke-width="4" stroke-dasharray="98 126" stroke-linecap="round" transform="rotate(-90)"/>
+      <text x="0" y="4" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="10" font-weight="700">API</text>
+    </g>
+  </g>
+</svg>
