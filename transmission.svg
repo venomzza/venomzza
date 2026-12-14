@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 100" width="850" height="100">
+  <defs>
+    <linearGradient id="transBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#070b14"/>
+    </linearGradient>
+  </defs>
+  <rect width="850" height="100" rx="16" fill="url(#transBg)"/>
+  <rect x="0.75" y="0.75" width="848.5" height="98.5" rx="15.5" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+  <text x="28" y="34" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700">Transmission</text>
+  <text x="28" y="54" fill="#64748b" font-family="ui-monospace, monospace" font-size="11.5">Open to full-stack roles, collaborations &amp; security research</text>
+
+  <g transform="translate(475, 28)" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">
+    <rect x="0" y="0" width="110" height="38" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <text x="55" y="23" text-anchor="middle" fill="#7dd3fc">Portfolio</text>
+
+    <rect x="122" y="0" width="110" height="38" rx="10" fill="#0f172a" stroke="#f97316" stroke-opacity="0.5"/>
+    <text x="177" y="23" text-anchor="middle" fill="#fdba74">Ubuntu OS</text>
+
+    <rect x="244" y="0" width="104" height="38" rx="10" fill="#0f172a" stroke="#6366f1" stroke-opacity="0.5"/>
+    <text x="296" y="23" text-anchor="middle" fill="#a5b4fc">LinkedIn</text>
+  </g>
+</svg>
