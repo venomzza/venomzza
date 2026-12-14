@@ -1,23 +1,28 @@
 <div align="center">
 
-  <img src="https://www.gitskins.com/api/section/galaxy?username=venomzza&theme=midnight&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F126817640%3Fu%3De952be1b492935edf7575c8d293706a7b6885e68%26v%3D4&pv=SNapDzNpykqvyHPN" width="100%" alt="GitSkins Repo Galaxy" />
+  <img src="https://raw.githubusercontent.com/venomzza/venomzza/main/galaxy-hero.svg" width="100%" alt="Baibhav Kumar — Midnight Galaxy" />
 
   <br />
 
-  ### Brightest stars
-
-  <img src="https://www.gitskins.com/api/section/projects?username=venomzza&theme=midnight&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F126817640%3Fu%3De952be1b492935edf7575c8d293706a7b6885e68%26v%3D4&pv=SNapDzNpykqvyHPN" width="100%" alt="Brightest Stars" />
+  <img src="https://raw.githubusercontent.com/venomzza/venomzza/main/brightest-stars.svg" width="100%" alt="Brightest Stars" />
 
   <br />
 
-  ### Elements
-
-  <img src="https://www.gitskins.com/api/section/stack?username=venomzza&theme=midnight&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F126817640%3Fu%3De952be1b492935edf7575c8d293706a7b6885e68%26v%3D4&pv=SNapDzNpykqvyHPN" width="100%" alt="Language Stack" />
+  <img src="https://raw.githubusercontent.com/venomzza/venomzza/main/elements-stack.svg" width="100%" alt="Elements Language Stack" />
 
   <br />
 
-  ### Transmission
+  <a href="https://baibhavconnect.vercel.app/"><img src="https://raw.githubusercontent.com/venomzza/venomzza/main/transmission.svg" width="100%" alt="Transmission" /></a>
 
-  <img src="https://www.gitskins.com/api/section/social?username=venomzza&theme=midnight&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F126817640%3Fu%3De952be1b492935edf7575c8d293706a7b6885e68%26v%3D4&pv=SNapDzNpykqvyHPN" width="100%" alt="Transmission" />
+  <p>
+    <a href="https://baibhavconnect.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-38bdf8?style=flat&logo=vercel&logoColor=white&labelColor=0f172a" alt="Portfolio" /></a>&nbsp;
+    <a href="https://ubantuportfolio.vercel.app/"><img src="https://img.shields.io/badge/Ubuntu_OS-Launch-f97316?style=flat&logo=ubuntu&logoColor=white&labelColor=0f172a" alt="Ubuntu Portfolio" /></a>&nbsp;
+    <a href="https://www.linkedin.com/in/baibhavkumar-connect"><img src="https://img.shields.io/badge/LinkedIn-Connect-6366f1?style=flat&logo=linkedin&logoColor=white&labelColor=0f172a" alt="LinkedIn" /></a>&nbsp;
+    <img src="https://komarev.com/ghpvc/?username=venomzza&color=38bdf8&style=flat&label=Views" alt="Profile Views" />
+  </p>
+
+  <br />
+
+  <img src="https://raw.githubusercontent.com/venomzza/venomzza/output/snake.svg" alt="Contribution Snake" />
 
 </div>
