@@ -1,44 +1,63 @@
 <div align="center">
-  <!-- GitHub Stats -->
-<img src="https://github-readme-stats-olive-beta-82.vercel.app/api?username=venomzza&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" />
+  <img src="https://raw.githubusercontent.com/venomzza/venomzza/main/banner.svg" width="100%" alt="Baibhav Kumar Banner" />
 
-  <img src="https://github-readme-stats-olive-beta-82.vercel.app/api/top-langs/?username=venomzza&layout=compact&theme=dracula" />
+  <a href="https://baibhavconnect.vercel.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Full-Stack+Developer+%E2%80%A2+Next.js+%26+Node.js;Cybersecurity+%26+Backend+Engineering;Problem+Solver+%E2%80%A2+Java+%26+JavaScript" alt="Typing SVG" />
+  </a>
+
+  <p>
+    <a href="https://baibhavconnect.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-58a6ff?style=flat&logo=vercel&logoColor=white&labelColor=161b22" alt="Portfolio" /></a>&nbsp;
+    <a href="https://ubantuportfolio.vercel.app/"><img src="https://img.shields.io/badge/Ubuntu_OS-Launch-E95420?style=flat&logo=ubuntu&logoColor=white&labelColor=161b22" alt="Ubuntu Portfolio" /></a>&nbsp;
+    <a href="https://www.linkedin.com/in/baibhavkumar-connect"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white&labelColor=161b22" alt="LinkedIn" /></a>&nbsp;
+    <img src="https://komarev.com/ghpvc/?username=venomzza&color=8957e5&style=flat&label=Views" alt="Profile Views" />
+  </p>
 </div>
 
-###
+---
 
-<img align="left" height="100" src="hacker-operating-laptop-cartoon-icon-illustration-technology-icon-concept-isolated-flat-cartoon-style.png"  />
+### About Me
 
-###
+```ts
+const baibhav = {
+  role: "Full-Stack Developer & Security Enthusiast",
+  stack: ["Next.js", "React", "Node.js", "Express", "Prisma", "MongoDB"],
+  interests: ["Web Development", "Cybersecurity", "System Design", "DSA"],
+  languages: ["C", "Java", "JavaScript", "PHP"],
+  portfolio: "https://baibhavconnect.vercel.app/"
+};
+```
 
-<img align="right" height="100" src="web-development-programmer-engineering-coding-website-augmented-reality-interface-screens-developer-project-engineer-programming-software-application-design-cartoon-illustration.png"  />
+---
 
-###
+### Tech Stack
 
-<img src="https://raw.githubusercontent.com/venomzza/venomzza/output/snake.svg" alt="Snake animation" />
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=c,java,js,php,nextjs,react,tailwind,html,css,nodejs,express,prisma,mongodb,mysql,git,github,vercel,linux,vscode&perline=10&theme=dark" alt="Tech Stack" />
 </div>
 
-###
+---
+
+### GitHub Analytics
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <img src="https://github-readme-stats-olive-beta-82.vercel.app/api?username=venomzza&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&include_all_commits=true&count_private=true" alt="Baibhav's GitHub Stats" />
+      </td>
+      <td align="center">
+        <img src="https://github-readme-stats-olive-beta-82.vercel.app/api/top-langs/?username=venomzza&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+      </td>
+    </tr>
+  </table>
+  <br />
+  <img src="https://streak-stats.demolab.com?user=venomzza&theme=tokyonight&hide_border=true&background=0d1117&disable_animations=true" alt="GitHub Streak" />
+</div>
+
+---
+
+### Contribution Graph
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/venomzza/venomzza/output/snake.svg" alt="Snake animation" />
+</div>
