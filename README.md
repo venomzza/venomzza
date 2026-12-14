@@ -1,18 +1,7 @@
 <div align="center">
-
-  <img src="https://raw.githubusercontent.com/venomzza/venomzza/main/galaxy-hero.svg" width="100%" alt="Baibhav Kumar — Midnight Galaxy" />
-
-  <br />
-
-  <img src="https://raw.githubusercontent.com/venomzza/venomzza/main/brightest-stars.svg" width="100%" alt="Brightest Stars" />
-
-  <br />
-
-  <img src="https://raw.githubusercontent.com/venomzza/venomzza/main/elements-stack.svg" width="100%" alt="Elements Language Stack" />
-
-  <br />
-
-  <a href="https://baibhavconnect.vercel.app/"><img src="https://raw.githubusercontent.com/venomzza/venomzza/main/transmission.svg" width="100%" alt="Transmission" /></a>
+  <a href="https://baibhavconnect.vercel.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=520&lines=Hey%2C+I'm+Baibhav+Kumar+%F0%9F%91%8B;Full-Stack+Developer+%E2%80%A2+Next.js+%26+Node.js;Cybersecurity+%26+Backend+Engineering;Problem+Solver+%E2%80%A2+Java+%26+JavaScript" alt="Typing SVG" />
+  </a>
 
   <p>
     <a href="https://baibhavconnect.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-38bdf8?style=flat&logo=vercel&logoColor=white&labelColor=0f172a" alt="Portfolio" /></a>&nbsp;
@@ -20,9 +9,53 @@
     <a href="https://www.linkedin.com/in/baibhavkumar-connect"><img src="https://img.shields.io/badge/LinkedIn-Connect-6366f1?style=flat&logo=linkedin&logoColor=white&labelColor=0f172a" alt="LinkedIn" /></a>&nbsp;
     <img src="https://komarev.com/ghpvc/?username=venomzza&color=38bdf8&style=flat&label=Views" alt="Profile Views" />
   </p>
+</div>
 
+---
+
+### About Me
+
+```js
+const baibhav = {
+  role: "Full-Stack Developer & Security Enthusiast",
+  stack: ["Next.js", "React", "Node.js", "Express", "Prisma", "MongoDB"],
+  interests: ["Web Development", "Cybersecurity", "System Design", "DSA"],
+  languages: ["C", "Java", "JavaScript", "PHP"],
+  portfolio: "https://baibhavconnect.vercel.app/"
+};
+```
+
+---
+
+### Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=c,java,js,php,nextjs,react,tailwind,html,css,nodejs,express,prisma,mongodb,mysql,git,github,vercel,linux,vscode&perline=10&theme=dark" alt="Tech Stack" />
+</div>
+
+---
+
+### GitHub Analytics
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <img src="https://github-readme-stats-olive-beta-82.vercel.app/api?username=venomzza&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&include_all_commits=true&count_private=true" alt="Baibhav's GitHub Stats" />
+      </td>
+      <td align="center">
+        <img src="https://github-readme-stats-olive-beta-82.vercel.app/api/top-langs/?username=venomzza&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+      </td>
+    </tr>
+  </table>
   <br />
+  <img src="https://streak-stats.demolab.com?user=venomzza&theme=tokyonight&hide_border=true&background=0d1117&disable_animations=true" alt="GitHub Streak" />
+</div>
 
-  <img src="https://raw.githubusercontent.com/venomzza/venomzza/output/snake.svg" alt="Contribution Snake" />
+---
 
+### Contribution Graph
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/venomzza/venomzza/output/snake.svg" alt="Snake animation" />
 </div>
