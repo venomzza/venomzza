@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 230" width="850" height="230">
+  <defs>
+    <linearGradient id="stackBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0d1424"/>
+    </linearGradient>
+    <linearGradient id="barJs" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#fde047"/>
+    </linearGradient>
+    <linearGradient id="barNext" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/><stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="barJava" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ea580c"/><stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <linearGradient id="barDb" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/><stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="barWeb" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="850" height="230" rx="16" fill="url(#stackBg)"/>
+  <rect x="0.75" y="0.75" width="848.5" height="228.5" rx="15.5" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+  <text x="28" y="36" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">Elements — Language &amp; Tech Stack</text>
+  <text x="28" y="54" fill="#64748b" font-family="ui-monospace, monospace" font-size="11.5">Core technologies powering my builds</text>
+
+  <!-- Row 1: JavaScript -->
+  <g transform="translate(28, 76)">
+    <circle cx="6" cy="8" r="4" fill="#fde047"/>
+    <text x="18" y="12" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">JavaScript / Node.js</text>
+    <rect x="210" y="2" width="520" height="10" rx="5" fill="#1e293b"/>
+    <rect x="210" y="2" width="440" height="10" rx="5" fill="url(#barJs)"/>
+    <text x="794" y="12" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="12">45%</text>
+  </g>
+
+  <!-- Row 2: Next.js / React -->
+  <g transform="translate(28, 106)">
+    <circle cx="6" cy="8" r="4" fill="#38bdf8"/>
+    <text x="18" y="12" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">Next.js / React</text>
+    <rect x="210" y="2" width="520" height="10" rx="5" fill="#1e293b"/>
+    <rect x="210" y="2" width="320" height="10" rx="5" fill="url(#barNext)"/>
+    <text x="794" y="12" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="12">25%</text>
+  </g>
+
+  <!-- Row 3: Java / C -->
+  <g transform="translate(28, 136)">
+    <circle cx="6" cy="8" r="4" fill="#fb923c"/>
+    <text x="18" y="12" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">Java / C (DSA)</text>
+    <rect x="210" y="2" width="520" height="10" rx="5" fill="#1e293b"/>
+    <rect x="210" y="2" width="210" height="10" rx="5" fill="url(#barJava)"/>
+    <text x="794" y="12" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="12">15%</text>
+  </g>
+
+  <!-- Row 4: MongoDB / MySQL / Prisma -->
+  <g transform="translate(28, 166)">
+    <circle cx="6" cy="8" r="4" fill="#34d399"/>
+    <text x="18" y="12" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">MongoDB / MySQL</text>
+    <rect x="210" y="2" width="520" height="10" rx="5" fill="#1e293b"/>
+    <rect x="210" y="2" width="145" height="10" rx="5" fill="url(#barDb)"/>
+    <text x="794" y="12" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="12">10%</text>
+  </g>
+
+  <!-- Row 5: HTML / CSS / PHP -->
+  <g transform="translate(28, 196)">
+    <circle cx="6" cy="8" r="4" fill="#a78bfa"/>
+    <text x="18" y="12" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">HTML / CSS / PHP</text>
+    <rect x="210" y="2" width="520" height="10" rx="5" fill="#1e293b"/>
+    <rect x="210" y="2" width="85" height="10" rx="5" fill="url(#barWeb)"/>
+    <text x="794" y="12" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="12">5%</text>
+  </g>
+</svg>
