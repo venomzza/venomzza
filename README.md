@@ -1,28 +1,44 @@
 <div align="center">
+  <!-- GitHub Stats -->
+<img src="https://github-readme-stats-olive-beta-82.vercel.app/api?username=venomzza&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" />
 
-  <img src="https://raw.githubusercontent.com/venomzza/venomzza/main/galaxy-hero.svg" width="100%" alt="Baibhav Kumar — Midnight Galaxy" />
-
-  <br />
-
-  <img src="https://raw.githubusercontent.com/venomzza/venomzza/main/brightest-stars.svg" width="100%" alt="Brightest Stars" />
-
-  <br />
-
-  <img src="https://raw.githubusercontent.com/venomzza/venomzza/main/elements-stack.svg" width="100%" alt="Elements Language Stack" />
-
-  <br />
-
-  <a href="https://baibhavconnect.vercel.app/"><img src="https://raw.githubusercontent.com/venomzza/venomzza/main/transmission.svg" width="100%" alt="Transmission" /></a>
-
-  <p>
-    <a href="https://baibhavconnect.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-38bdf8?style=flat&logo=vercel&logoColor=white&labelColor=0f172a" alt="Portfolio" /></a>&nbsp;
-    <a href="https://ubantuportfolio.vercel.app/"><img src="https://img.shields.io/badge/Ubuntu_OS-Launch-f97316?style=flat&logo=ubuntu&logoColor=white&labelColor=0f172a" alt="Ubuntu Portfolio" /></a>&nbsp;
-    <a href="https://www.linkedin.com/in/baibhavkumar-connect"><img src="https://img.shields.io/badge/LinkedIn-Connect-6366f1?style=flat&logo=linkedin&logoColor=white&labelColor=0f172a" alt="LinkedIn" /></a>&nbsp;
-    <img src="https://komarev.com/ghpvc/?username=venomzza&color=38bdf8&style=flat&label=Views" alt="Profile Views" />
-  </p>
-
-  <br />
-
-  <img src="https://raw.githubusercontent.com/venomzza/venomzza/output/snake.svg" alt="Contribution Snake" />
-
+  <img src="https://github-readme-stats-olive-beta-82.vercel.app/api/top-langs/?username=venomzza&layout=compact&theme=dracula" />
 </div>
+
+###
+
+<img align="left" height="100" src="hacker-operating-laptop-cartoon-icon-illustration-technology-icon-concept-isolated-flat-cartoon-style.png"  />
+
+###
+
+<img align="right" height="100" src="web-development-programmer-engineering-coding-website-augmented-reality-interface-screens-developer-project-engineer-programming-software-application-design-cartoon-illustration.png"  />
+
+###
+
+<img src="https://raw.githubusercontent.com/venomzza/venomzza/output/snake.svg" alt="Snake animation" />
+
+###
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
+</div>
+
+###
